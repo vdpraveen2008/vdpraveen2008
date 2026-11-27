@@ -1,0 +1,2 @@
+## Hi there 👋
+  I am Praveen V D, a first-year B.E Computer Science and Engineering student at Saveetha Engineering College. I am passionate about technology, programming, and learning new skills. I am currently learning Python and interested in exploring new technologies, improving my technical knowledge, and developing problem-solving skills. I aim to continuously learn and grow in the field of computer science.
